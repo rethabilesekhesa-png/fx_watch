@@ -1,0 +1,3 @@
+# Run every weekday at 10:30 Kigali time.
+# Edit /absolute/path/to/fx-watch/scripts/run_daily_report.sh before installing.
+30 10 * * 1-5 TZ=Africa/Kigali /absolute/path/to/fx-watch/scripts/run_daily_report.sh >> /absolute/path/to/fx-watch/data/derived-data/fx_watch.log 2>&1
